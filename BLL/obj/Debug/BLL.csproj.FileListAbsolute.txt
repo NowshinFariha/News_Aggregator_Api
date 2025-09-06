@@ -1,0 +1,14 @@
+E:\DOT NET\NewsAggregatorAPI\BLL\bin\Debug\BLL.dll
+E:\DOT NET\NewsAggregatorAPI\BLL\bin\Debug\BLL.pdb
+E:\DOT NET\NewsAggregatorAPI\BLL\bin\Debug\DAL.dll
+E:\DOT NET\NewsAggregatorAPI\BLL\bin\Debug\DAL.pdb
+E:\DOT NET\NewsAggregatorAPI\BLL\obj\Debug\BLL.csproj.AssemblyReference.cache
+E:\DOT NET\NewsAggregatorAPI\BLL\obj\Debug\BLL.csproj.CoreCompileInputs.cache
+E:\DOT NET\NewsAggregatorAPI\BLL\obj\Debug\BLL.csproj.Up2Date
+E:\DOT NET\NewsAggregatorAPI\BLL\obj\Debug\BLL.dll
+E:\DOT NET\NewsAggregatorAPI\BLL\obj\Debug\BLL.pdb
+E:\DOT NET\NewsAggregatorAPI\BLL\bin\Debug\DAL.dll.config
+E:\DOT NET\NewsAggregatorAPI\BLL\bin\Debug\EntityFramework.dll
+E:\DOT NET\NewsAggregatorAPI\BLL\bin\Debug\EntityFramework.xml
+E:\DOT NET\NewsAggregatorAPI\BLL\bin\Debug\AutoMapper.dll
+E:\DOT NET\NewsAggregatorAPI\BLL\bin\Debug\AutoMapper.xml

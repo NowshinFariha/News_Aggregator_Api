@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\DOT NET\\NewsAggregatorAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D296C939-4248-43A3-A03A-7AF3172A65FD}|DAL\\DAL.csproj|e:\\dot net\\newsaggregatorapi\\dal\\repos\\categoryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D296C939-4248-43A3-A03A-7AF3172A65FD}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\categoryrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D296C939-4248-43A3-A03A-7AF3172A65FD}|DAL\\DAL.csproj|E:\\DOT NET\\NewsAggregatorAPI\\DAL\\DataAccessFactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D296C939-4248-43A3-A03A-7AF3172A65FD}|DAL\\DAL.csproj|solutionrelative:DAL\\DataAccessFactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{94270B49-D9F3-4CE6-B514-66B96D304D0C}|BLL\\BLL.csproj|E:\\DOT NET\\NewsAggregatorAPI\\BLL\\Services\\CategoryService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94270B49-D9F3-4CE6-B514-66B96D304D0C}|BLL\\BLL.csproj|solutionrelative:BLL\\Services\\CategoryService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2626432-7B45-48CD-9F94-A1DC30AE2E3A}|ApiApp\\ApiApp.csproj|E:\\DOT NET\\NewsAggregatorAPI\\ApiApp\\Controllers\\CategoryController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B2626432-7B45-48CD-9F94-A1DC30AE2E3A}|ApiApp\\ApiApp.csproj|solutionrelative:ApiApp\\Controllers\\CategoryController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D296C939-4248-43A3-A03A-7AF3172A65FD}|DAL\\DAL.csproj|E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Interface\\IRepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D296C939-4248-43A3-A03A-7AF3172A65FD}|DAL\\DAL.csproj|solutionrelative:DAL\\Interface\\IRepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D296C939-4248-43A3-A03A-7AF3172A65FD}|DAL\\DAL.csproj|E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Migrations\\202506250703069_RemoveSourceIdFromNewsArticles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D296C939-4248-43A3-A03A-7AF3172A65FD}|DAL\\DAL.csproj|solutionrelative:DAL\\Migrations\\202506250703069_RemoveSourceIdFromNewsArticles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D296C939-4248-43A3-A03A-7AF3172A65FD}|DAL\\DAL.csproj|E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Models\\NewsArticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D296C939-4248-43A3-A03A-7AF3172A65FD}|DAL\\DAL.csproj|solutionrelative:DAL\\Models\\NewsArticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D296C939-4248-43A3-A03A-7AF3172A65FD}|DAL\\DAL.csproj|E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Models\\Category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D296C939-4248-43A3-A03A-7AF3172A65FD}|DAL\\DAL.csproj|solutionrelative:DAL\\Models\\Category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D296C939-4248-43A3-A03A-7AF3172A65FD}|DAL\\DAL.csproj|E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Migrations\\202506250607595_AddWebsiteToNewsSource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D296C939-4248-43A3-A03A-7AF3172A65FD}|DAL\\DAL.csproj|solutionrelative:DAL\\Migrations\\202506250607595_AddWebsiteToNewsSource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D296C939-4248-43A3-A03A-7AF3172A65FD}|DAL\\DAL.csproj|E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Models\\NewsSource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D296C939-4248-43A3-A03A-7AF3172A65FD}|DAL\\DAL.csproj|solutionrelative:DAL\\Models\\NewsSource.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataAccessFactory.cs",
+              "DocumentMoniker": "E:\\DOT NET\\NewsAggregatorAPI\\DAL\\DataAccessFactory.cs",
+              "RelativeDocumentMoniker": "DAL\\DataAccessFactory.cs",
+              "ToolTip": "E:\\DOT NET\\NewsAggregatorAPI\\DAL\\DataAccessFactory.cs",
+              "RelativeToolTip": "DAL\\DataAccessFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T05:22:58.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "E:\\DOT NET\\NewsAggregatorAPI\\BLL\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\CategoryService.cs",
+              "ToolTip": "E:\\DOT NET\\NewsAggregatorAPI\\BLL\\Services\\CategoryService.cs",
+              "RelativeToolTip": "BLL\\Services\\CategoryService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T05:21:57.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "E:\\DOT NET\\NewsAggregatorAPI\\ApiApp\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "ApiApp\\Controllers\\CategoryController.cs",
+              "ToolTip": "E:\\DOT NET\\NewsAggregatorAPI\\ApiApp\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "ApiApp\\Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T05:21:13.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IRepo.cs",
+              "DocumentMoniker": "E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Interface\\IRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Interface\\IRepo.cs",
+              "ToolTip": "E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Interface\\IRepo.cs",
+              "RelativeToolTip": "DAL\\Interface\\IRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T22:15:31.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoryRepo.cs",
+              "DocumentMoniker": "E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Repos\\CategoryRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\CategoryRepo.cs",
+              "ToolTip": "E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Repos\\CategoryRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\CategoryRepo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T23:23:06.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "202506250703069_RemoveSourceIdFromNewsArticles.cs",
+              "DocumentMoniker": "E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Migrations\\202506250703069_RemoveSourceIdFromNewsArticles.cs",
+              "RelativeDocumentMoniker": "DAL\\Migrations\\202506250703069_RemoveSourceIdFromNewsArticles.cs",
+              "ToolTip": "E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Migrations\\202506250703069_RemoveSourceIdFromNewsArticles.cs",
+              "RelativeToolTip": "DAL\\Migrations\\202506250703069_RemoveSourceIdFromNewsArticles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T07:03:18.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "NewsArticle.cs",
+              "DocumentMoniker": "E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Models\\NewsArticle.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\NewsArticle.cs",
+              "ToolTip": "E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Models\\NewsArticle.cs",
+              "RelativeToolTip": "DAL\\Models\\NewsArticle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T06:25:34.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Category.cs",
+              "DocumentMoniker": "E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\Category.cs",
+              "ToolTip": "E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Models\\Category.cs",
+              "RelativeToolTip": "DAL\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T06:24:48.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "202506250607595_AddWebsiteToNewsSource.cs",
+              "DocumentMoniker": "E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Migrations\\202506250607595_AddWebsiteToNewsSource.cs",
+              "RelativeDocumentMoniker": "DAL\\Migrations\\202506250607595_AddWebsiteToNewsSource.cs",
+              "ToolTip": "E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Migrations\\202506250607595_AddWebsiteToNewsSource.cs",
+              "RelativeToolTip": "DAL\\Migrations\\202506250607595_AddWebsiteToNewsSource.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T06:08:09.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NewsSource.cs",
+              "DocumentMoniker": "E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Models\\NewsSource.cs",
+              "RelativeDocumentMoniker": "DAL\\Models\\NewsSource.cs",
+              "ToolTip": "E:\\DOT NET\\NewsAggregatorAPI\\DAL\\Models\\NewsSource.cs",
+              "RelativeToolTip": "DAL\\Models\\NewsSource.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T06:05:38.222Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

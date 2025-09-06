@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\ApiApp",
+    "\\ApiApp\\Controllers",
+    "\\BLL",
+    "\\BLL\\Services",
+    "\\DAL",
+    "\\DAL\\Repos"
+  ],
+  "SelectedNode": "\\DAL\\Repos\\CategoryRepo.cs",
+  "PreviewInSolutionExplorer": false
+}
